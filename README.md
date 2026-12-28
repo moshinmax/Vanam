@@ -2,6 +2,8 @@
 
 ### Discover the quiet side of your preferred location.
 
+**Preview:** [vanamlive.vercel.app](https://vanamlive.vercel.app)
+
 VANAM. is a dark-mode editorial travel discovery website — a calm, curated way to find
 weekend escapes in nature and cafe hangouts in town, beginning with Jagtial, Telangana,
 and built to grow, district by district, to wherever you call home.
